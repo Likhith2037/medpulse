@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+uploads/*
+!uploads/.gitkeep
+backups/*.dump
+nginx/certs/*.key
+nginx/certs/*.crt
+playwright-report/
+test-results/
+
+local/data/
+__pycache__/
+*.pyc
+*.sqlite3*

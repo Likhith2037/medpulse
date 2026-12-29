@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "prisma": "^8.0.0-rc.45",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.7",
+    "@grpc/proto-loader": "^0.8.1",
+    "@prisma/client": "^7.10.1"
+  }
+}
